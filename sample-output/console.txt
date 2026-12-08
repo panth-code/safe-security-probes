@@ -1,0 +1,4 @@
+fixture app on http://127.0.0.1:4599
+1 finding(s), 1 probe(s) not run
+  [medium] Missing security headers: content-security-policy, strict-transport-security, x-content-type-options, x-frame-options, referrer-policy
+wrote output/report.md

@@ -1,0 +1,21 @@
+{
+  "name": "safe-security-probes",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Read-only web security checks with a safety guard.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "demo": "bash demo.sh"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
